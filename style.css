@@ -3,6 +3,9 @@
     margin: 8px;
     padding: 0;
 }
+body{
+    padding-left:10px;
+}
 /*Container div Styles*/
 #boxes
 {
@@ -12,6 +15,7 @@
     justify-content: space-around;
     align-items: center;
     height: 200px;
+    border-radius:10px;
     background-color: RGBA(220,120,230,50%);
 }
 /*Boxes Styles*/
@@ -44,24 +48,118 @@ p,h3
     height: 300px;
     text-align: center;
 }
+/*Navigation Bar Styles*/
 #navdiv
 {
     border-radius: 10px;
     padding: 10px;
     display: flex;
     flex-direction: row;
-    justify-content: flex-start;
+    justify-content: space-evenly;
     align-items: center;
-    width: 100%;
     height: 50px;
     background-color: pink;
 }
+
+/*Ordered List Styles*/
 ol
 {
     list-style-type: none;
+    list-style-position:inside;
     display: flex;
     flex-direction: row;
     justify-content: space-around;
     align-items: center;
     width: 100%;
+}
+
+/*Table Styles*/
+#tableid
+{
+    border-collapse:collapse;
+    width:100%;
+    border:2px solid blue;
+    text-align: center;
+}
+/*Table Data and Table Header Styles*/
+td,th
+{
+    border:2px solid blue;
+    padding:10px;
+    color:white;
+}
+tr
+{
+    border:2px solid blue;
+    align-items: center;
+}
+
+/*Event Cards Styles*/
+.eventcards
+{
+    height:220px;
+    margin:10px;
+    padding:10px;
+    display:flex;
+    flex-direction:row;
+    justify-content:space-evenly;
+    background-color: pink;
+    border-radius:10px;
+}
+
+/*Card Styles*/
+.Card
+{
+    width:200px;
+    height:210px;
+    background-color:seagreen;
+    border-radius:10px;
+    text-align:center;
+}
+
+/*Card Hover Effect*/
+.Card:hover
+{
+    cursor:pointer;
+    width:220px;
+    height:220px;
+    transition:1s;
+    border:2px solid black;
+}
+#card4
+{
+    display:none;
+}
+#card3
+{
+    visibility:hidden;
+}
+
+/*Media Query for Responsive Design*/
+@media only screen and (max-width: 768px)
+{
+    .eventcards
+    {
+        width:90%;
+        flex-direction:column;
+        height:90%;
+    }
+    .Card
+    {
+        width:90%;
+        height:100%;
+    }
+    #navdiv
+    {
+        flex-direction:column;
+        height:100%;
+    }
+    #boxes
+    {
+        flex-direction:column;
+    }
+    ol
+    {
+        flex-direction:column;
+    }
 }
