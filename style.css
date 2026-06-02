@@ -1,0 +1,67 @@
+/*Page Styles*/
+*{
+    margin: 8px;
+    padding: 0;
+}
+/*Container div Styles*/
+#boxes
+{
+    width: 100%;
+    height: 500px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 200px;
+    background-color: RGBA(220,120,230,50%);
+}
+/*Boxes Styles*/
+.box{
+    width: 300px;
+    height: 100px;
+    background-color: seagreen;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+p{
+    color:white;
+}
+
+p,h3
+{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+#headers
+{
+    font-family: 'Playwrite GB S Guides', cursive;
+    font-weight: 400;
+    font-style: normal;
+    background: linear-gradient(to right,white,black,red);    
+}
+.para
+{
+    height: 300px;
+    text-align: center;
+}
+#navdiv
+{
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    height: 50px;
+    background-color: pink;
+}
+ol
+{
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+}
